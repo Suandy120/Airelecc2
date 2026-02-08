@@ -1,0 +1,199 @@
+/* =====================
+   RESET Y BASE
+===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #f4f7fb;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* =====================
+   MENÚ
+===================== */
+.menu {
+  background: linear-gradient(90deg, #1e90ff, #00c6ff);
+  color: white;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.menu h1 {
+  font-size: 26px;
+}
+
+.menu nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+.menu nav a:hover {
+  text-decoration: underline;
+}
+
+/* =====================
+   HERO / PORTADA
+===================== */
+.hero {
+  height: 85vh;
+  background: url("Imagenes/WhatsApp\ Image\ 2026-02-02\ at\ 9.24.18\ PM.jpeg")
+    center / cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-texto {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px 30px;
+  border-radius: 16px;
+  color: white;
+}
+
+.hero-texto h2 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero-texto p {
+  font-size: 18px;
+}
+
+/* =====================
+   SECCIÓN QUIÉNES SOMOS
+===================== */
+.somos {
+  max-width: 1200px;
+  margin: 80px auto;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.somos-texto {
+  flex: 2;
+}
+
+.somos-texto h3 {
+  font-size: 32px;
+  color: #1e90ff;
+  margin-bottom: 15px;
+}
+
+.somos-texto p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.somos-imagen {
+  flex: 1;
+}
+
+.somos-imagen img {
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* =====================
+   SECCIÓN INVERTIDA
+===================== */
+.somos.invertido {
+  flex-direction: row;
+}
+
+/* =====================
+   SERVICIOS
+===================== */
+.servicios {
+  max-width: 1200px;
+  margin: 80px auto;
+  padding: 0 40px;
+}
+
+.servicios h3 {
+  text-align: center;
+  font-size: 36px;
+  color: #1e90ff;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card h4 {
+  margin: 15px;
+  font-size: 22px;
+  color: #1e90ff;
+}
+
+.card p {
+  margin: 0 15px 20px;
+}
+
+/* =====================
+   FOOTER
+===================== */
+footer {
+  background: #1e90ff;
+  color: white;
+  text-align: center;
+  padding: 30px;
+  margin-top: 60px;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 768px) {
+  .somos,
+  .somos.invertido {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .menu {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero-texto h2 {
+    font-size: 36px;
+  }
+}
